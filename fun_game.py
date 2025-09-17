@@ -255,7 +255,7 @@ class Game:
 
             if self.p2 == 'Alex':
                 if self.p2_turn:
-                    self.screen.blit(alejandro_stats2.image, a_stats2.rect)
+                    self.screen.blit(alejandro_stats2.image, alejandro_stats2.rect)
 
             if self.p2 == 'Chris':
                 if self.p2_turn:
